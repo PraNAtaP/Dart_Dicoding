@@ -3,7 +3,7 @@ import 'dart:math';
 dynamic studentInfo() {
   // TODO 1
 
-  var name = 'Your Name';
+  var name = 'Pranata Putrandana'; 
   var favNumber = 7;
   var isDicodingStudent = true;
 
@@ -11,7 +11,7 @@ dynamic studentInfo() {
   return [name, favNumber, isDicodingStudent];
 }
 
-dynamic circleArea(num r) {
+double circleArea(num r) {
   // Menggunakan konstanta pi dari dart:math untuk presisi yang lebih baik
   // dan konsistensi dengan standar library.
   if (r < 0) {
